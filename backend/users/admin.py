@@ -1,0 +1,8 @@
+from django.contrib import admin
+from .models import UserProfile
+
+
+@admin.register(UserProfile)
+class UserProfileAdmin(admin.ModelAdmin):
+    list_display = ('telegram_id', 'username', 'first_name', 'last_seen')
+    search_fields = ('telegram_id', 'username', 'first_name')
