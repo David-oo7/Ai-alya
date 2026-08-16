@@ -222,3 +222,4 @@ ham moslab beraman.
   proxy endpoint qo'shiladi, `voice.js`da `speak()` o'sha endpointni
   chaqiradigan qilib almashtiriladi.
 "# Ai-alya" 
+"# Ai-alya" 
